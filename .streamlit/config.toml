@@ -1,0 +1,36 @@
+# TrustDesk look & feel. Streamlit picks light or dark from the viewer's settings;
+# both palettes are defined so the app looks right either way.
+
+[theme]
+font = "sans-serif"
+baseRadius = "0.75rem"
+buttonRadius = "0.75rem"
+baseFontSize = 15
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#2563eb"
+backgroundColor = "#f7f8fb"
+secondaryBackgroundColor = "#eef1f7"
+textColor = "#111827"
+borderColor = "#dde2ec"
+linkColor = "#1d4ed8"
+
+[theme.light.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f4f9"
+
+[theme.dark]
+primaryColor = "#5b8def"
+backgroundColor = "#0f1420"
+secondaryBackgroundColor = "#1a2130"
+textColor = "#e7eaf0"
+borderColor = "#2b3445"
+linkColor = "#8ab0ff"
+
+[theme.dark.sidebar]
+backgroundColor = "#141a27"
+secondaryBackgroundColor = "#1d2535"
+
+[client]
+toolbarMode = "minimal"

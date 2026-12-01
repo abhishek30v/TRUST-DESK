@@ -1,0 +1,22 @@
+# --- Core orchestration ---
+langgraph>=0.2
+
+# --- LLM (Anthropic Claude) ---
+anthropic>=2.14
+
+# --- Retrieval & web search ---
+pinecone>=5
+tavily-python>=0.5
+
+# --- Document loading ---
+pypdf>=4
+python-docx>=1.1
+
+# --- App / config ---
+streamlit>=1.35
+python-dotenv>=1.0
+pydantic>=2.6
+truststore>=0.9   # use the OS certificate store (needed behind corporate SSL proxies)
+
+# --- Testing ---
+pytest>=8

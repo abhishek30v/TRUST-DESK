@@ -1,0 +1,12 @@
+Enterprise IT Service Management (ITSM) & Internal Knowledge Operations — Applicable across any multi-unit organization (IT, BFSI, Healthcare, Manufacturing, Retail) to automate employee IT self-service, policy compliance queries, and internal knowledge retrieval.
+
+
+* Idea/Solution Title-
+
+TrustDesk: Evidence-Graded Agentic RAG Assistant for Enterprise IT Support
+
+
+* Problem Statement-
+
+Employees across large, multi-unit enterprises struggle to find accurate answers in vast internal IT knowledge bases covering VPN setups, password policies, compliance rules, and laptop troubleshooting. Because locating the right unit-specific document is difficult, employees repeatedly raise redundant support tickets and emails. Traditional keyword searches return overwhelming document lists rather than clear answers, while standard chatbots risk confidently hallucinating inaccurate responses without verified company data. Solving this is vital to eliminate repetitive IT support overhead and give employees fast, trustworthy answers grounded in private enterprise knowledge.
+

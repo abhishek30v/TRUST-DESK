@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/memory_index.json
+data/uploads/
+data/trustdesk.db
+data/demo_index.json
